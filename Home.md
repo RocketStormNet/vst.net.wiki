@@ -3,7 +3,7 @@ The aim is to gradually replace the .chm (download) documentation with online do
 Please contact me when you feel a specific topic is missing in the documentation.
 
 * [Installation](Installing-VST.NET)
-* Build source code
+* [Build source code](Build-Source-Code)
 	* [Build Configurations](Build-Configurations)
 * Development
 	* Samples
