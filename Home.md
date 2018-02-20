@@ -6,7 +6,7 @@ Please contact me when you feel a specific topic is missing in the documentation
 * [Build source code](Build-Source-Code)
 	* [Build Configurations](Build-Configurations)
 * Development
-	* Samples
+	* [Samples](Samples)
 	* [VS project & item templates](VS-project-&-item-templates)
 	* Getting started
 
