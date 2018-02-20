@@ -23,7 +23,7 @@ A more finer grained control can be achieved by using the individual build scrip
 ### What Configuration to Choose?
 
 So with all these options, which one should you use?
-Well it depends. 😊
+Well it depends. 😉
 What type of dependencies do you use (besides the usual System assemblies)? Are any of those specifically x86 or x64? Then you should mark all your assemblies as such for it will hint to that fact.
 For managed assemblies it really doesn’t matter that much. The assembly is tagged with the configuration but may as well run fine in other environments.
 The important thing is the Jacobi.Vst.Interop assembly. That is the assembly that is loaded first (renamed to your plugin name) and is a native assembly.&#160; So trying to load a x86 Jacobi.Vst.Interop into a 64-bit process will fail or the other way around.
