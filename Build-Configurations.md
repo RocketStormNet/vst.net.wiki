@@ -10,6 +10,7 @@ The solution and project files of the VST.NET Code folder –containing the main
 - **x86** - This configuration will build all assemblies for x86 (Win32 for Jacobi.Vst.Interop).
 - **x64** - This configuration will build all assemblies for x64.
 
+
 ### Build Automation
 
 The _**‘Build’**_ folder contains some scripts that use the _MsBuild.exe_ to build the solution in various configurations. This was built to provide me with an easy way to build all the different configurations with “one click of a button”. The file _**BuildAndPackageRTM.cmd**_ is the entry point for a completely automated build for all configurations (both Clr2 and Clr4, both Debug and Release).
@@ -19,6 +20,7 @@ The _**‘Build’**_ folder contains some scripts that use the _MsBuild.exe_ to
 **Note**: that these scripts are not designed to work with the Visual Studio Express editions (were projects of different languages cannot be mixed into one solution).
 
 A more finer grained control can be achieved by using the individual build scripts located in the _**‘Build\Code’**_ folder. I hope the names of the scripts are self explanatory.
+
 
 ### What Configuration to Choose?
 
