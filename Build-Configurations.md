@@ -15,3 +15,18 @@ The solution and project files of the VST.NET Code folder –containing the main
 The _**‘Build’**_ folder contains some scripts that use the _MsBuild.exe_ to build the solution in various configurations. This was built to provide me with an easy way to build all the different configurations with “one click of a button”. The file _**BuildAndPackageRTM.cmd**_ is the entry point for a completely automated build for all configurations (both Clr2 and Clr4, both Debug and Release).
 
 **Note**: that the script depends on a command line version of 7-zip to create a .zip package. The executable is checked-in in the Build folder. The complete archive (and license) can be found in the _**‘Support\External’**_ folder.
+
+**Note**: that these scripts are not designed to work with the Visual Studio Express editions (were projects of different languages cannot be mixed into one solution).
+
+A more finer grained control can be achieved by using the individual build scripts located in the _**‘Build\Code’**_ folder. I hope the names of the scripts are self explanatory.
+
+### What Configuration to Choose?
+
+So with all these options, which one should you use?
+Well it depends. 😊
+What type of dependencies do you use (besides the usual System assemblies)? Are any of those specifically x86 or x64? Then you should mark all your assemblies as such for it will hint to that fact.
+For managed assemblies it really doesn’t matter that much. The assembly is tagged with the configuration but may as well run fine in other environments.
+The important thing is the Jacobi.Vst.Interop assembly. That is the assembly that is loaded first (renamed to your plugin name) and is a native assembly.&#160; So trying to load a x86 Jacobi.Vst.Interop into a 64-bit process will fail or the other way around.
+
+
+For more information on build targets in Visual Studio see also: [http://visualstudiohacks.com/articles/visual-studio-net-platform-target-explained/](http://visualstudiohacks.com/articles/visual-studio-net-platform-target-explained/)
